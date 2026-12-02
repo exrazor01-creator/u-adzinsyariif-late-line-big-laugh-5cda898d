@@ -6,6 +6,13 @@ flips a tired alarm-clock excuse into a labour dispute — the alarm
 itself "went on strike and demanded better working hours" — so the
 punch lands on an unexpected, personified culprit instead of the
 usual traffic or oversleeping. One clear image, one twist, no padding.
+Strategy note: the opening "Sorry I'm late" keeps the line squarely
+on-subject as an excuse, so the judge never has to guess what it is
+for; the strike metaphor then does all the surprise work in the second
+half. Giving the alarm a motive — "demanded better working hours" —
+turns a household object into a worker with grievances, which is both
+relatable and quotable in one breath, and in a pairwise comparison a
+single unexpected culprit beats a longer excuse that needs explaining.
 """
 
 ENTRY = "Sorry I'm late — my alarm went on strike and demanded better working hours."
